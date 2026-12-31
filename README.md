@@ -41,6 +41,5 @@ Energiemakler-Webinar: https://vp.stromvertrieb24.de/energiemakler-webinar-raum
 - Termin: https://cal.com/wedlersven
 - Ort: Bad Kissingen, Bayern
 
-<p align="center"><img src="sven-wedler.jpg" alt="Sven Wedler" width="180"></p>
 
 <p align="center"><strong>PowerNexx – Next Level Energie ⚡</strong></p>
