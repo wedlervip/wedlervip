@@ -34,6 +34,43 @@ Energiemakler-Webinar: https://vp.stromvertrieb24.de/energiemakler-webinar-raum
 - Sprechende Holo-Visitenkarte – Demo: https://sven.powernexx.de
 - NexxVerse – digitale Voxel-Welt von PowerNexx – https://nexxverse.de
 
+## 🔗 Links zum Kopieren
+
+**MCP (KI-Check)**
+```
+https://powernexx.de/mcp
+```
+
+**API für Partner**
+```
+https://powernexx.de/api-partner
+```
+
+**API für Entwickler**
+```
+https://powernexx.de/api-entwickler
+```
+
+**Gewerbe-Tarifrechner**
+```
+https://powernexx.de/gewerbe-tarifrechner
+```
+
+**Privat-Tarifrechner**
+```
+https://powernexx.de/tarifrechner
+```
+
+**Rechnung scannen**
+```
+https://powernexx.de/rechnung-scannen
+```
+
+**Partner werden**
+```
+https://powernexx.de/partner-60
+```
+
 ## 📞 Kontakt
 
 - Telefon: 0971 12184903
